@@ -1,0 +1,54 @@
+<!DOCTYPE HTML>
+<html lang="es">
+	<head>
+		<!-- Tumbaco Santana Gabriel Alejandro - P1 -->
+		
+		<title>Tumbaco Santana | Videos</title>
+		
+		<!-- Metadata -->
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width,initial-scale=1.0">	
+		<meta name="author" content="Gatumbac">
+		<meta name="keywords" content="HTML, CSS, JS">
+		
+		<!-- Enlaces -->
+		<!-- <link rel="stylesheet" href="styles.css"> -->
+		<link rel="icon" href="../img/icons/Wigglytuff.ico">
+	</head>
+	<body>
+		<header>
+			<a href="../../index.html">Volver</a>
+			<hr>
+			<h1>Practica de etiquetas de Video</h1>
+		</header>
+		<main>
+			<hr>
+			<section>
+				<h2>Etiqueta video</h2>
+					<!--Atributos de control booleanos: autoplay, loop, muted, controls, playsinline-->
+					<video src="../video/dj.mp4" autoplay loop muted controls></video>
+				<hr>
+			</section>
+			<section>
+					<!--Se puede especificar mas sources como en picture para mejorar el performance dependiendo del navegador-->
+					<!--ojo al preload (none o metadata) puede mejorar el performance-->
+				<h2>Etiqueta video con sources</h2>
+					<video autoplay loop muted>
+						<source src="../video/dj.webm" type="video/webm">
+						<source src="../video/dj.ogv" type="video/ogv">
+						<source src="../video/dj.mp4" type="video/mp4">
+					</video>
+				<hr>
+			</section>
+			<section>
+				<h2>Incrustar un video con iframe</h2>
+					<iframe width="560" height="315" src="https://www.youtube.com/embed/CfEOwQnd-OM?si=xydVN9m4F-1wkgUu" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+				<hr>
+			</section>
+		</main>
+		<footer>
+			<p>&copy; Gabriel Tumbaco 2025. Todos los derechos reservados</p>
+		</footer>
+	</body>
+	<script></script>
+</html>

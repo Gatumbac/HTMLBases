@@ -1,0 +1,90 @@
+<!DOCTYPE HTML>
+<html lang="es">
+	<head>
+		<!-- Tumbaco Santana Gabriel Alejandro - P1 -->
+		
+		<title>Tumbaco Santana | Formularios</title>
+		
+		<!-- Metadata -->
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width,initial-scale=1.0">	
+		<meta name="author" content="Gatumbac">
+		<meta name="keywords" content="HTML, CSS, JS">
+		
+		<!-- Enlaces -->
+		<!-- <link rel="stylesheet" href="styles.css"> -->
+		<link rel="icon" href="../img/icons/Wigglytuff.ico">
+	</head>
+	<body>
+		<header>
+			<a href="../../index.html">Volver</a>
+			<hr>
+			<h1>Practica de etiquetas de Formulario</h1>
+		</header>
+		<main>
+			<hr>
+			<section>
+				<h2>Creando un formulario</h2>
+				<form method="GET" enctype="mutipart/form-data" action="../../index.html">
+					<fieldset>
+						<legend>Datos del Estudiante</legend>
+						<label for="name">Nombre</label>
+						<input type="text" name="name" id="name" placeholder="Introduce tu nombre" required>
+						
+						<label for="date">Fecha de nacimiento</label>
+						<input type="date" name="date" id="date">
+						
+						<label for="email">Email</label>
+						<input type="email" name="email" id="email" placeholder="Introduce tu email">
+
+						<label for="password">Password</label>
+						<input type="password" name="password" id="password">
+						
+						<label for="message">Mensaje</label>
+						<textarea id="message" placeholder="Introduce tu mensaje"></textarea>
+						
+						<label for="file">PDF de su cedula</label>
+						<input type="file" name="file" id="file" accept="application/pdf">
+					</fieldset>
+			
+					<fieldset>
+						<legend>Datos de contacto</legend>
+						<label for="tel">Telefono</label>
+						<input type="tel" name="tel" id="tel" placeholder="Introduce tu numero celular">
+						
+						<label for="contact">Medio de contacto</label>
+						<select id="contact" name="contact" required>
+							<option value="" disabled selected>-- Selecciona una opcion --</option>
+							<option value="1">Email</option>
+							<option value="2">Correo</option>
+						</select>
+						
+						<div>
+							<p>Preferencia de Entrevista</p>
+							
+							<!-- Debe tener el mismo name para que funcione en conjunto -->
+							<label for="presencial">Presencial</label>
+							<input id="presencial" type="radio" name="preference" value="onsite" required>
+							
+							<label for="virtual">Virtual</label>
+							<input id="virtual" type="radio" name="preference" value="online">
+						</div>
+
+					</fieldset>
+					
+					<input type="submit" value="Enviar formulario">
+					<input type="reset" value="Resetear formulario">
+				</form>
+				<hr>
+			</section>
+			<section>
+				<h2>Seccion 2</h2>
+				<hr>
+			</section>
+		</main>
+		<footer>
+			<p>&copy; Gabriel Tumbaco 2025. Todos los derechos reservados</p>
+		</footer>
+	</body>
+	<script></script>
+</html>

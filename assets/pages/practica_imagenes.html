@@ -1,0 +1,60 @@
+<!DOCTYPE HTML>
+<html lang="es">
+	<head>
+		<!-- Tumbaco Santana Gabriel Alejandro - P1 -->
+		
+		<title>Tumbaco Santana | Imagenes</title>
+		
+		<!-- Metadata -->
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width,initial-scale=1.0">	
+		<meta name="author" content="Gatumbac">
+		<meta name="keywords" content="HTML, CSS, JS">
+		
+		<!-- Enlaces -->
+		<!-- <link rel="stylesheet" href="styles.css"> -->
+		<link rel="icon" href="../img/icons/Wigglytuff.ico">
+	</head>
+	<body>
+		<header>
+			<a href="../../index.html">Volver</a>
+			<hr>
+			<h1>Practica de etiquetas de imagenes</h1>
+		</header>
+		<main>
+			<hr>
+			<section>
+				<h2>Etiqueta img</h2>
+					<img src="../img/espol3.jpg" alt="Universidad ESPOL" loading="lazy" width="600">
+					<!-- el atributo loading lazy puede mejorar la carga de imagenes y la velocidad del sitio-->
+				<hr>
+			</section>
+			<section>
+				<h2>Etiqueta figure</h2>
+				<!-- Se usa como contenedor para agregar informacion adicional sobre la imagen -->
+				<!-- No solo puede contener imagenes, sirve para otros elementos como videos, audios, etc -->
+				
+					<figure>
+						<img src="../img/espol4.jpg" alt="Universidad #1 del Ecuador" width="600">
+						<figcaption>La ESPOL, la universidad #1 del pais</figcaption>
+					</figure>
+				<hr>
+			</section>
+			<section>
+				<h2>Etiqueta picture</h2>
+				<!-- Se usa para mejorar el performance del sitio al brindar una serie de imagenes en diferentes formatos (.webp, .avif) -->
+				<!-- El navegador es quien elige que tipo de formato soporta. Es una etiqueta muy versatil -->
+				
+					<picture>
+						<source srcset="../img/espol1.webp" type="image/webp" width="600">
+						<img src="../img/espol3.jpg" alt="espol">
+					</picture>
+				<hr>
+			</section>
+		</main>
+		<footer>
+			<p>&copy; Gabriel Tumbaco 2025. Todos los derechos reservados</p>
+		</footer>
+	</body>
+	<script></script>
+</html>

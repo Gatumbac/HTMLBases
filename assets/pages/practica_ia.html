@@ -1,0 +1,173 @@
+<!DOCTYPE HTML>
+<html lang="es">
+	<head>
+		<!-- AVISO: DOCUMENTO CREADO CON IA PARA PRACTICA IA -->
+		<!-- Practica combinada: resumen de todas las prácticas -->
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="author" content="Gatumbac">
+		<title>Prácticas combinadas - Gabriel Tumbaco</title>
+
+		<!-- Referencias a CSS compartidos -->
+		<!-- Se usan rutas relativas desde esta carpeta: assets/pages/ -->
+		<link rel="stylesheet" href="../css/menu.css">
+		<link rel="stylesheet" href="../css/table.css">
+
+		<link rel="icon" href="../img/icons/Wigglytuff.ico">
+	</head>
+	<body>
+		<!-- Enlace de regreso al index principal -->
+		<header>
+			<a href="../../index.html">Volver al inicio</a>
+			<hr>
+			<h1>Resumen de prácticas (IA generated)</h1>
+			<!-- Comentario: navegación interna rápida entre secciones -->
+			<nav>
+				<ul class="mh">
+					<li><a href="#texto">Texto</a></li>
+					<li><a href="#imagenes">Imágenes</a></li>
+					<li><a href="#audio">Audio</a></li>
+					<li><a href="#video">Video</a></li>
+					<li><a href="#formularios">Formularios</a></li>
+					<li><a href="#tablas">Tablas</a></li>
+					<li><a href="#listas">Listas</a></li>
+					<li><a href="#js">JavaScript</a></li>
+					<li><a href="#canva">Canva / Builder</a></li>
+				</ul>
+			</nav>
+		</header>
+
+		<main>
+			<!-- Sección: Texto -->
+			<section id="texto">
+				<h2>Etiquetas de texto</h2>
+				<!-- Comentario: ejemplos de encabezados y uso semántico del texto -->
+				<p>Esta sección resume el uso de etiquetas de texto como <strong>&lt;h1&gt;..&lt;h6&gt;</strong>, <em>&lt;p&gt;</em>, <code>&lt;time&gt;</code>, <code>&lt;code&gt;</code> y otros elementos semánticos.</p>
+				<div>
+					<h1>Título: Ejemplo H1</h1>
+					<p>Un párrafo de ejemplo con <strong>texto importante</strong> y <em>énfasis</em>.</p>
+				</div>
+				<hr>
+			</section>
+
+			<!-- Sección: Imágenes -->
+			<section id="imagenes">
+				<h2>Imágenes</h2>
+				<!-- Comentario: usamos img, figure y picture para mejorar accesibilidad y performance -->
+				<p>Ejemplo con <code>&lt;img loading="lazy"&gt;</code> y un <code>&lt;figure&gt;</code> con pie de foto.</p>
+				<figure>
+					<img src="../img/espol3.jpg" alt="Universidad ESPOL" loading="lazy" width="400">
+					<figcaption>La ESPOL - ejemplo práctico</figcaption>
+				</figure>
+				<p>Ejemplo de <code>&lt;picture&gt;</code> para servir WebP cuando el navegador lo soporte:</p>
+				<picture>
+					<source srcset="../img/espol1.webp" type="image/webp">
+					<img src="../img/espol3.jpg" alt="ESPOL fallback" width="400">
+				</picture>
+				<hr>
+			</section>
+
+			<!-- Sección: Audio -->
+			<section id="audio">
+				<h2>Audio</h2>
+				<!-- Comentario: mostrar un reproductor con controls y fuentes alternativas -->
+				<p>Uso de la etiqueta <code>&lt;audio&gt;</code> con atributo <code>controls</code> y <code>&lt;source&gt;</code> para múltiples formatos.</p>
+				<audio controls preload="metadata">
+					<source src="../audio/sample-1.aac" type="audio/aac">
+					<source src="../audio/taller.mp3" type="audio/mpeg">
+					Tu navegador no soporta la etiqueta audio.
+				</audio>
+				<hr>
+			</section>
+
+			<!-- Sección: Video -->
+			<section id="video">
+				<h2>Video</h2>
+				<!-- Comentario: video con varias fuentes y ejemplo de iframe embed -->
+				<p>Ejemplo de etiqueta <code>&lt;video&gt;</code> con fuentes alternativas y un iframe de YouTube.</p>
+				<video controls width="480">
+					<source src="../video/dj.webm" type="video/webm">
+					<source src="../video/dj.mp4" type="video/mp4">
+					Tu navegador no soporta la etiqueta video.
+				</video>
+
+				<h3>Video incrustado (YouTube)</h3>
+				<iframe width="560" height="315" src="https://www.youtube.com/embed/CfEOwQnd-OM" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+				<hr>
+			</section>
+
+			<!-- Sección: Formularios -->
+			<section id="formularios">
+				<h2>Formularios</h2>
+				<!-- Comentario: ejemplo simple de formulario con etiquetas semánticas -->
+				<form method="GET" action="../../index.html">
+					<fieldset>
+						<legend>Datos de ejemplo</legend>
+						<label for="f-name">Nombre</label>
+						<input id="f-name" name="name" type="text" placeholder="Tu nombre" required>
+						<label for="f-email">Email</label>
+						<input id="f-email" name="email" type="email" placeholder="tu@ejemplo.com">
+					</fieldset>
+					<input type="submit" value="Enviar">
+				</form>
+				<hr>
+			</section>
+
+			<!-- Sección: Tablas -->
+			<section id="tablas">
+				<h2>Tablas</h2>
+				<!-- Comentario: se aplica el css en ../css/table.css para mejorar aspecto -->
+				<table>
+					<caption>Ejemplo de tabla</caption>
+					<thead>
+						<tr><th>Nombre</th><th>Apellido</th><th>Edad</th></tr>
+					</thead>
+					<tbody>
+						<tr><td>Gabriel</td><td>Tumbaco</td><td>20</td></tr>
+						<tr><td>Juan</td><td>Perez</td><td>20</td></tr>
+					</tbody>
+				</table>
+				<hr>
+			</section>
+
+			<!-- Sección: Listas -->
+			<section id="listas">
+				<h2>Listas</h2>
+				<p>Ejemplos: ordenadas, no ordenadas y listas de definiciones.</p>
+				<ol><li>Elemento 1</li><li>Elemento 2</li></ol>
+				<ul><li>Elemento A</li><li>Elemento B</li></ul>
+				<dl><dt>Termino</dt><dd>Definición</dd></dl>
+				<hr>
+			</section>
+
+			<!-- Sección: JavaScript -->
+			<section id="js">
+				<h2>JavaScript</h2>
+				<!-- Comentario: referenciamos ../js/script.js que muestra un alert al hacer click -->
+				<p>Ejemplo interactivo simple: botón que ejecuta código en <code>../js/script.js</code>.</p>
+				<button id="button">Haz click</button>
+				<hr>
+			</section>
+
+			<!-- Sección: Recursos externos (Canva / Builder) -->
+			<section id="canva">
+				<h2>Canva / Builder</h2>
+				<p>Enlaces a trabajos externos:</p>
+				<ul>
+					<li><a href="https://gatumbac0604.my.canva.site/descubreecuador" target="_blank">Descubre Ecuador - Canva</a></li>
+					<li><a href="https://sites.google.com/fiec.espol.edu.ec/portafolio-gabriel-tumbaco?usp=sharing" target="_blank">Portafolio - Google Sites</a></li>
+				</ul>
+				<hr>
+			</section>
+
+		</main>
+
+		<footer>
+			<p>&copy; Gabriel Tumbaco 2025. Todos los derechos reservados</p>
+			<!-- Comentario: siempre es buena práctica indicar autor y año -->
+		</footer>
+
+		<!-- Scripts: cargamos el script general con defer -->
+		<script src="../js/script.js" defer></script>
+	</body>
+</html>
